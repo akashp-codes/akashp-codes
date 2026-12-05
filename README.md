@@ -1,153 +1,72 @@
-# 👋 Hi, I'm Akash P
+<h1 align="center">Hi, I'm Akash P 👋</h1>
 
-### MCA Graduate | Software Developer | AI & Machine Learning Enthusiast
+<p align="center">
+  <b>MCA Graduate · Software Development · AI / Machine Learning</b><br>
+  📍 Bengaluru, India
+</p>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Software+Development+Enthusiast;Exploring+AI%2C+ML+%26+Generative+AI;Building+Projects+and+Learning+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+Profile!;Software+Development+Enthusiast;Exploring+AI%2C+ML+%26+Generative+AI;Building+Projects+and+Learning+Every+Day)" alt="Typing SVG" /> \</p>
-
-\<p align="center">   \<a href="[https://github.com/akashp-codes](https://github.com/akashp-codes)">     \<img src="[https://img.shields.io/badge/GitHub-AkashP--Codes-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-AkashP--Codes-181717?style=for-the-badge\&logo=github)" />   \</a>   \<img src="[https://img.shields.io/badge/Focus-AI%20%26%20Software%20Development-6C63FF?style=for-the-badge](https://img.shields.io/badge/Focus-AI%20%26%20Software%20Development-6C63FF?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Location-Bengaluru%2C%20India-00A86B?style=for-the-badge&logo=googlemaps&logoColor=white](https://img.shields.io/badge/Location-Bengaluru%2C%20India-00A86B?style=for-the-badge\&logo=googlemaps\&logoColor=white)" /> \</p>
+<p align="center">
+  <a href="mailto:akashb1902@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/akashp-codes?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
+</p>
 
 ---
 
 ## 🚀 About Me
 
-I'm an MCA graduate passionate about software development, Artificial Intelligence, and Machine Learning.
+I'm passionate about artificial intelligence and enjoy building AI projects, experimenting with new technologies and improving my technical skills.
 
-I enjoy exploring new technologies, solving problems, and building practical applications. I have hands-on experience with programming, web development, databases, and machine learning through academic projects and internships.
+- 🎓 MCA from Brindavan College of Engineering (2024–2026)
+- 💼 Interned in software development and artificial intelligence
+- 🌱 Interested in Machine Learning, Generative AI and backend development
+- 🤝 Open to entry-level and internship opportunities
 
-- 🎓 MCA Graduate (2026) – Brindavan College of Engineering
-- 💻 Interested in Software Development and AI/ML
-- 🤖 Exploring Machine Learning, Generative AI and LLMs
-- 🌱 Continuously learning and improving my technical skills
-- 🔍 Interested in building real-world applications
-- 🤝 Open to learning opportunities and collaboration
+## 🛠️ Tech Stack
 
----
-
-## 🛠️ Technical Skills
-
-### 💻 Programming Languages
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,js,mysql](https://skillicons.dev/icons?i=python,java,js,mysql)" />
-\</p>
-
-### 🌐 Frontend Development
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" /> \</p>
-
-### ⚙️ Backend Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,flask,spring](https://skillicons.dev/icons?i=nodejs,flask,spring)" />
-\</p>
-
-### 🧠 AI, Machine Learning & Data Science
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,pytorch,sklearn](https://skillicons.dev/icons?i=python,pytorch,sklearn)" />
-\</p>
-
-- Pandas
-- NumPy
-- Matplotlib
-- Scikit-learn
-- XGBoost
-- PyTorch
-- Retrieval-Augmented Generation (RAG)
-- Large Language Models (LLMs)
-
-### 🗄️ Databases & Tools
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode](https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode)" />
-\</p>
-
-- REST APIs
-- Supabase
-- CI/CD
-- JUnit
-- Database Schema Design
-
----
+| Area | Tools |
+|---|---|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white) ![REST API](https://img.shields.io/badge/REST_API-005571) |
+| **Databases** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white) |
+| **Data / ML / GenAI** | ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-337AB7) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-6E40C9) |
+| **Tools & Testing** | ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white) ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF) ![JUnit](https://img.shields.io/badge/JUnit-25A162?logo=junit5&logoColor=white) |
 
 ## 📌 Featured Projects
 
-### 1. 🩺 Diabetes Detection Using Machine Learning
+### 🩺 [Diabetes Detection using Machine Learning](https://github.com/akashp-codes/diabetes-detection-ml)
+`Python` `Flask` `scikit-learn` `Pandas` `Matplotlib`
 
-**Technologies:** Python | Pandas | NumPy | Scikit-learn | Flask | Matplotlib
+- Cleaned 768 patient records with 8 medical features (PIMA dataset)
+- Compared Logistic Regression, Random Forest and SVM with cross-validation
+- Reached about **80% test accuracy** with the best model
+- Served real-time predictions through a Flask REST API
 
-- Developed an end-to-end machine learning solution for diabetes prediction.
-- Worked with the PIMA Indian Diabetes dataset containing 768 patient records.
-- Performed data cleaning, preprocessing and exploratory data analysis.
-- Compared Logistic Regression, Random Forest and Support Vector Machine models.
-- Applied feature scaling and cross-validation.
-- Achieved approximately 80% test accuracy with the best-performing model.
-- Built a Flask REST API to serve predictions.
+### 🏦 Bank Management System
+`Java` `Spring Boot` `MySQL` `JUnit`
 
-🔗 [View Project on GitHub](https://github.com/akashp-codes/diabetes-detection-ml)
+- Account creation, deposits, withdrawals and fund transfers
+- Role-based access control for admin and customer users
+- Custom database schema and JUnit tests for core service methods
 
-### 2. 🏦 Bank Management System
+## 💼 Experience
 
-**Technologies:** Java | Spring Boot | MySQL | JUnit
+**Software Development Intern**, Cyber Space Technologies, Bengaluru *(30 days)*
+Worked on frontend, backend and API integration for a web application, including testing and UI improvements.
 
-- Developed a banking application with essential banking operations.
-- Implemented account creation, deposits, withdrawals and fund transfers.
-- Designed database schemas for customer and transaction records.
-- Implemented role-based access control for admin and customer users.
-- Used JUnit for testing core service methods.
+**Artificial Intelligence Intern**, Edutainer (PAT Technologies), Bengaluru *(4 months)*
+Studied AI, ML, Generative AI and LLMs, and trained and evaluated models for a diabetes detection project.
 
-🔗 [Explore My Repositories](https://github.com/akashp-codes?tab=repositories)
+## 🎓 Education & Certifications
 
----
+| Qualification | Institution | Years | CGPA |
+|---|---|---|---|
+| Master of Computer Applications | Brindavan College of Engineering | 2024–2026 | 8.2 |
+| Bachelor of Computer Applications | CMR University | 2021–2024 | 8.6 |
 
-## 💼 Internship Experience
-
-### Artificial Intelligence Intern – Edutainer (PAT Technologies)
-
-- Learned Artificial Intelligence and Machine Learning concepts.
-- Explored Generative AI and Large Language Models.
-- Worked on a Diabetes Detection project using a Kaggle dataset.
-- Practiced data preprocessing and machine learning model training.
-- Explored real-world applications of AI technologies.
-
-### Software Development Intern – Cyber Space Technologies
-
-- Contributed to frontend and backend development.
-- Assisted in developing application features.
-- Worked on user-friendly interfaces and responsive design.
-- Tested application functionality and identified bugs.
-- Worked with APIs for frontend and backend communication.
+- Python for Data Science and AI (Coursera)
+- Java Swing GUI Certification (Mindluster)
 
 ---
 
-## 🎓 Education
-
-| Qualification                           | Institution                      | Year      | CGPA |
-| --------------------------------------- | -------------------------------- | --------- | ---- |
-| Master of Computer Applications (MCA)   | Brindavan College of Engineering | 2024–2026 | 8.2  |
-| Bachelor of Computer Applications (BCA) | CMR University                   | 2021–2024 | 8.6  |
-
-## 📜 Certifications
-
-- Python for Data Science and AI – Coursera
-- Java Swing GUI Certification – Mindluster
-
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=akashp-codes&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=akashp-codes\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=akashp-codes&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=akashp-codes\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=akashp-codes&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=akashp-codes\&theme=tokyonight\&hide_border=true)" /> \</p>
-
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=akashp-codes&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=akashp-codes\&theme=tokyo-night\&hide_border=true)" width="95%" /> \</p>
-
----
-
-## 🤝 Let's Connect
-
-\<p align="center">   \<a href="[https://github.com/akashp-codes](https://github.com/akashp-codes)">     \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="mailto\:akashb1902\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
-
-\<p align="center">   💡 Always learning. Always building. Always improving. \</p>
-
-\<p align="center">   ⭐ Thank you for visiting my profile! \</p>
+<p align="center"><i>Thanks for visiting! Feel free to explore my work and get in touch.</i></p>
